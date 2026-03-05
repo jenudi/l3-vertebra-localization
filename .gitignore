@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# Except these
+!.gitignore
+!README.md
+!*.pdf
+!assets/
+!assets/**
+!images/
+!images/**
